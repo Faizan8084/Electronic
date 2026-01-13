@@ -1,0 +1,500 @@
+#main{
+    width: 900px;
+    height: 1200px;
+    background-color: white;
+}
+#navbar{
+    width: 900px;
+    height: 50px;
+    background-color: black;
+}
+#navbar li{
+    float: left;
+    list-style: none;
+    position: relative;
+    top: -3px;
+    left: 125px;
+    display: inline;
+    padding: 0px 14px;
+    margin: auto;
+}
+#navbar h2{
+    color: white;
+    position: relative;
+    top: 6px;
+    left: 20px;
+    display: inline;
+    font-size: xx-large;
+    font-weight: bold;
+}
+#navbar li a{
+    color: white;
+    text-decoration: none;
+    position: relative;
+    top: -34px;
+    left: 0px;
+}
+#navbar details{
+color: white;
+position: relative;
+top: -34px;
+left: 0px;
+}
+#navbar input{
+    position: relative;
+    top: -48px;
+    left: 185px;
+    color: black;
+    background-color: white;
+    border: 2px solid white;
+    display: inline;
+    width: 130px;
+    height: 35px;
+    padding: 0px 16px;
+}
+#navbar input:hover{
+    background-color: white;
+    border-color: white;
+}
+#navbar details p{
+    color: black;
+}
+#container1{
+    width: 800px;
+    height: 300px;
+    background-color:#9e9e9e26;
+    position: relative;
+    top: 15px;
+    left: 50px;
+    border: 1px solid black;
+}
+#box1{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 446px;
+    height: 251px;
+    background-color: red;
+    z-index: 2;
+}
+#box2{position: absolute;
+    top: 50px;
+    left: 150px;
+    width: 650px;
+    height: 250px;
+    background-color:#4ff7aee0;
+    z-index: 1;
+}
+   #innerbox{
+    position: relative;
+    top: -35px;
+    left: 296px;
+    background-color: white;
+    width: 330px;
+    height: 250px;
+   } 
+   #content1{
+    position: relative;
+    top: 3px;
+    left: 45px;
+    display: inline;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+   }
+   #content2{
+    position: relative;
+    top: 45px;
+    left: -110px;
+    display: inline;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+   }
+   #content3{
+    position: relative;
+    top: 55px;
+    left: 13px;
+    display: inline;
+    
+   }
+   #content4{
+    position: relative;
+    top: 56px;
+    left: 13px;
+    display: inline;
+    
+   }
+   #content5{
+    position: relative;
+    top: 56px;
+    left: 15px;
+    display: inline;
+
+   }
+   #content6{
+    position: relative;
+    top: 56px;
+    left: 20px;
+    display: inline;
+    margin: 60px;
+   }
+   #innerbox button{
+    width: 130px;
+    height: 45px;
+    background-color: black;
+    display: inline;
+    position: relative;
+    top: 70px;
+    left: 90px;
+   }
+   #innerbox a{
+    text-decoration: none;
+    color: white;
+   }
+
+#box1 video{
+    width: 446px;
+    height: 251px;
+}
+#container2{
+    width: 800px;
+    height: 150px;
+    background-color: black;
+position: relative;
+left: 50px;
+top: 40px;    
+}
+#container2 h1{
+    color: white;
+    position: relative;
+top:15px;
+left:150px; display: inline;
+}
+#content7{
+    color: white;
+    position: relative;
+top:55px;
+left: -195px; display: inline;
+}
+#content8{
+    color: white;
+    position: relative;
+top:55px;
+left: 115px; display: inline;
+}
+#container2 button{
+    background-color:#4ff7aee0;
+    
+    position: relative;
+    top: 10px;
+    left: 220px;
+    display: inline;
+    height: 40px;
+    width: 120px;
+}
+#container2 a{
+    color: white;
+    text-decoration: none;
+}
+#container3{
+    width: 900px;
+    height: 400px;
+    position:relative;
+top: 50px;
+background-image: url(backgroun\ image2.png.png);
+}
+#flex1{
+    width: 250px;
+    height: 200px;
+    display: flex;
+    position: relative;
+    top: 25px;
+    left: 580px;
+
+}
+#flex1left{
+    width: 145px;
+    height: 95px;
+    background-color: #4ff7aee0;
+
+}
+#flex1right{
+    width: 145px;
+    height: 95px;
+    background-color: #4ff7aee0;
+    position: relative;
+    left: 5px;
+}
+
+#flex2{
+    width: 250px;
+    height: 200px;
+    display: flex;
+    position: relative;
+    top: -65px;
+    left: 580px;
+}
+#flex2left{
+    width: 145px;
+    height: 95px;
+    background-color: #4ff7aee0;
+}
+#flex2right{
+    width: 145px;
+    height: 95px;
+    background-color: #4ff7aee0;
+    position: relative;
+    left: 5px;
+}
+#flex3{
+    width: 250px;
+    height: 200px;
+    display: flex;
+    position: relative;
+    top: -155px;
+    left: 580px;
+}
+#flex3left{
+    width: 145px;
+    height: 95px;
+    background-color: #4ff7aee0;
+    display: inline;
+}
+#flex3right{
+    width: 145px;
+    height: 95px;
+    background-color: #4ff7aee0;
+    position: relative;
+    left: 5px;
+    display: inline;
+}
+#data1{
+    display: inline;
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data2{
+    display: inline;
+    position: relative;
+    top: 30px;
+    left: -55px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data3{
+    display: inline;
+    position: relative;
+    top: 40px;
+    left: 12px;
+}
+#data4{
+    display: inline;
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data5{
+    display: inline;
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data6{
+    display: inline;
+    position: relative;
+    top: 20px;
+    left: -17px;
+    margin: 30px;
+    
+}
+#data7{
+    display: inline;
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data8{
+    display: inline;
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data9{
+    display: inline;
+    position: relative;
+    top: 20px;
+    left: -10px;
+    margin: 24px;
+}
+#data10{
+    display: inline;
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data11{
+    display: inline;
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data12{
+    display: block;
+    position: relative;
+    top: 17px;
+    left: 10px;
+    margin: 0px;
+}
+#data13{
+    display: inline;
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data14{
+    display: inline;
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data15{
+    display: block;
+    position: relative;
+    top: 17px;
+    left: 10px;
+    margin: 0px;
+}
+#data16{
+    display: inline;
+    position: relative;
+    top: 10px;
+    left: 10px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data17{
+    display: inline;
+    position: relative;
+    top: 32px;
+    left: -60px;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#data18{
+    display: block;
+    position: relative;
+    top: 40px;
+    left: 10px;
+    margin: 0px;
+}
+#text1{
+    position: relative;
+    top: -570px;
+    left: 80px;
+    display: inline;
+    color:black;
+    font-family: ui-monospace;
+    font-weight: bold;
+    font-size: 45px;
+
+}
+#text2{
+    position: relative;
+    top: -570px;
+    left: 80px;
+    display: inline;
+    color:black;
+    font-family: ui-monospace;
+    font-weight: bold;
+    
+
+}
+#footer{
+    position: relative;
+    top: 100px;
+    left: 50px;
+    display: flex;
+    width: 800px;
+    height: 250px;
+    background-color: black;
+}
+#footer1{
+    width: 400px;
+    height: 250px;
+    background-color: #4ff7aee0;
+}
+#footer2{
+    width: 400px;
+    height: 250px;
+    background-color: black;
+}
+#footer2 img{
+    width: 400px;
+    height: 250px;
+}
+#footer1 h1{
+    position: relative;
+    top: 55px;
+    left: 170px;
+    display: inline;
+    font-family: ui-monospace;
+    font-weight: bold;
+}
+#p1{
+    position: relative;
+    top: 85px;
+    left: 15px;
+    display: inline;
+    font-weight: bold;
+    color: black;
+    font-family: ui-monospace;
+    font-size: 25px;
+}
+#p2{
+    position: relative;
+    top: 84px;
+    left: 100px;
+    display: inline;
+    font-weight: bold;
+    color: black;
+    font-family: ui-monospace;
+    font-size: 25px;
+}
+#footer1 button{
+    position: relative;
+    top: 130px;
+    left: -85px;
+    display: inline;
+    background-color: black;
+    width: 120px;
+    height: 35px;
+}
+#footer1 a{
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+
